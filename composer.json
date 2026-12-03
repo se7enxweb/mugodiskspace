@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/mugodiskspace",
+    "description": "The purpose of this extension is to place statistics about disk space directly on your eZ Publish    dashboard (or in any template you want).",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/mugodiskspace",
+    "authors": [
+        {
+            "name": "mugoweb",
+            "homepage": "https://github.com/mugoweb",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/mugodiskspace/issues",
+        "source": "https://github.com/se7enxweb/mugodiskspace"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "mugodiskspace",
+        "exponential-extension-name": "mugodiskspace",
+        "ezpublish-legacy-extension-name": "mugodiskspace"
+    }
+}
